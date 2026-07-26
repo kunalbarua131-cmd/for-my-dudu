@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dear Future Husband (Dudu) ❤️</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Floating Background Hearts -->
+    <div class="bg-hearts" id="bgHearts"></div>
+
+    <!-- Screen 1: Quiz Lock -->
+    <div id="quizScreen" class="quiz-screen">
+        <div class="quiz-card anim-pop">
+            <div class="quiz-header">
+                <h2>🔐 Bubu's Love Quiz for Dudu</h2>
+                <p>Score 100% to Unlock the Secret Love Letter!</p>
+                <div class="score-board pulse-anim">Score: <span id="score">0</span> / <span id="totalQ">15</span></div>
+            </div>
+            
+            <div id="quizContainer">
+                <div id="questionBox" class="q-box"></div>
+                <div id="optionsBox" class="options-box"></div>
+            </div>
+
+            <p id="quizError" class="error-msg"></p>
+        </div>
+    </div>
+
+    <!-- Screen 2: Main Content (Slide Show) -->
+    <div id="mainContent" class="main-content hidden">
+        
+        <header class="hero">
+            <h1 class="glow-text text-bounce">Dear Future Husband (Dudu) 💖</h1>
+            <p class="subtitle">From your overdramatic, overloving Bubu 🫶</p>
+        </header>
+
+        <!-- YouTube Direct Redirect Button Card -->
+        <div class="card yt-card anim-pop glow-border">
+            <span class="badge float-anim">🎵 Hamara Fav Gana</span>
+            <h3>15 sec how I feel about you... 👇</h3>
+            <p class="song-subtext">Is link pe click karke hamara favorite gaana suno! 💖</p>
+            <a href="https://youtube.com/shorts/3Y63TlaLhQE?si=MiPSqXVLOHjLjVJC" target="_blank" class="yt-link-btn pulse-anim">
+                ▶ Click Here to Listen to Our Fav Song🎬
+            </a>
+        </div>
+
+        <!-- Slide Navigator -->
+        <div class="slide-indicator">
+            Slide <span id="currentSlideNum">1</span> / 6
+        </div>
+
+        <section class="slides-wrapper">
+            
+            <!-- Slide 1 -->
+            <div class="slide active-slide" id="slide1">
+                <div class="card anim-slide-right">
+                    <span class="badge float-anim">Aadat 💭</span>
+                    <p>Ek confession karu?</p>
+                    <p>Mujhe aapki aadat si ho gayi hai. Din me randomly yaad aa jaate ho. Koi gaana sunu toh aap yaad aate ho. Koi couple dikhe toh aap yaad aate ho. <b class="highlight-text">Koi bike dikhe toh yaad aata hai ki mera khadoos boyfriend mujhe abhi tak chalana nahi sikha raha! 😭😂</b></p>
+                </div>
+                <div class="card anim-slide-left">
+                    <span class="badge float-anim">Our Chill Dates 🥟📺</span>
+                    <p>Mujhe aapke saath boring life bhi exciting lagti hai. Chahe hum kuch na karein, bas saath baithke momos khayein ya lunch karein aur TMKOC ke episodes ya koi reels dekhein… <b class="highlight-text">mujhe woh bhi date lagti hai.</b></p>
+                </div>
+            </div>
+
+            <!-- Slide 2 -->
+            <div class="slide" id="slide2">
+                <div class="card anim-zoom">
+                    <span class="badge float-anim">Movie Star 🎬🌟</span>
+                    <p>Kabhi kabhi na mujhe lagta hai ki agar meri life ek movie hoti, toh uska favourite character aap hote. Main toh bas side me overacting karti rehti. 🤭</p>
+                </div>
+                <div class="card highlight-card anim-pop glow-border">
+                    <span class="badge float-anim">Why I Love You ❤️</span>
+                    <p>Pata hai mujhe aapme sabse zyada kya pasand hai? <b class="highlight-text">Ki aap ho. Bas.</b> Aapka hona hi mere liye kaafi hai. Aapki awaaz, aapki smile, aapka “hmm”, aapka gussa, aapka khadoos wala attitude… sab kuch mera favourite hai.</p>
+                    <small>(Haan haan, gussa bhi. Thoda hi. Zyada hua toh complaint kar dungi! 😤)</small>
+                </div>
+            </div>
+
+            <!-- Slide 3 -->
+            <div class="slide" id="slide3">
+                <div class="card anim-bounce">
+                    <span class="badge float-anim">Future Dreaming 🏔️☕</span>
+                    <p>Kabhi kabhi future imagine karti hu… hum dono kisi hill station pe, thandi hawa, garam chai, main nonstop bakbak kar rahi hu aur aap bas muskura ke sun rahe ho. Phir main bolungi <i>“photo lete hain”</i> aur aap bologe <i>“phir se?”</i> 😂</p>
+                </div>
+                <div class="card anim-fade">
+                    <span class="badge float-anim">Next Life Wish 🪷</span>
+                    <p>Aur suno… agar next life wagaira sach hoti hai na, toh waha bhi main Bhagwan se bolungi, <i>“Mujhe wahi wala khadoos ladka chahiye… bas is baar thoda aur romantic bana dena.”</i> 🤭❤️</p>
+                </div>
+            </div>
+
+            <!-- Slide 4 -->
+            <div class="slide" id="slide4">
+                <div class="card anim-slide-right">
+                    <span class="badge float-anim">Infinite Love ♾️</span>
+                    <p>Waise aapko pata hai? Main aapse itna pyaar karti hu ki kabhi kabhi khud hi confuse ho jaati hu ki itna saara pyaar aaya kahan se. Shayad aapki smile se… ya shayad aapki aankhon se… ya shayad isliye kyunki aap meri duniya ho.</p>
+                </div>
+                <div class="card promise-card anim-zoom glow-border">
+                    <span class="badge float-anim">Promise Me 🤝</span>
+                    <p>Bas ek kaam karna… <b class="highlight-text">kabhi mera haath mat chhodna.</b> Chahe hum kitna bhi lad lein, kitna bhi irritate karein ek dusre ko… end of the day mujhe wahi aap chahiye.</p>
+                </div>
+            </div>
+
+            <!-- Slide 5 -->
+            <div class="slide" id="slide5">
+                <div class="card anim-slide-left">
+                    <span class="badge float-anim">Comparison 🍕😴</span>
+                    <p>I love you more than pizza, more than momos, aur almost utna hi jitna mai sone se pyaar karti hu and cheeku se… aur trust me, <b class="highlight-text">that’s a HUGE deal.</b> 🤭❤️</p>
+                </div>
+                <div class="card final-card anim-pop glow-border">
+                    <h3>Favourite Place? 📍</h3>
+                    <p>Aur haan… agar kabhi koi pooche ki tumhari favourite place kaunsi hai… toh mera answer hoga:</p>
+                    <h2 class="quote pulse-anim">“Jahan mera Dudu ho.” 🥹❤️</h2>
+                </div>
+            </div>
+
+            <!-- Slide 6 -->
+            <div class="slide" id="slide6">
+                <div class="signature card anim-zoom glow-border">
+                    <p>Forever yours,</p>
+                    <h3 class="text-bounce">Tumhari overdramatic, overloving, overthinking… lekin sirf aapki <b>Bubu</b>. 🫶</h3>
+                    <div class="interactive-zone">
+                        <button class="love-btn pulse-anim" onclick="sendLove()">Send Big Hug to Bubu 🤗</button>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- Slide Controls -->
+        <div class="nav-controls">
+            <button id="prevBtn" onclick="changeSlide(-1)">❮ Previous</button>
+            <button id="nextBtn" onclick="changeSlide(1)">Next ❯</button>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
